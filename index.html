@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Number Guessing Game</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <main class="card">
+    <header class="top-bar">
+      <h1>Number Guessing Game</h1>
+      <button id="themeToggle" class="theme-btn" title="Toggle dark mode">🌙</button>
+    </header>
+
+    <p class="subtitle">Guess the secret number!</p>
+
+    <div class="difficulty">
+      <button class="diff-btn active" data-level="easy">Easy</button>
+      <button class="diff-btn" data-level="medium">Medium</button>
+      <button class="diff-btn" data-level="hard">Hard</button>
+    </div>
+
+    <p class="range" id="rangeLabel">Range: 1 to 50</p>
+
+    <div class="guess-area">
+      <input type="number" id="guessInput" placeholder="Enter your guess" />
+      <button id="guessBtn">Guess</button>
+    </div>
+
+    <p class="feedback" id="feedback"></p>
+
+    <div class="status">
+      <span>Attempts: <strong id="attempts">0</strong></span>
+      <span>Best: <strong id="bestScore">—</strong></span>
+    </div>
+
+    <button id="restartBtn" class="restart-btn">Restart</button>
+
+    <section class="stats">
+      <h2>Statistics</h2>
+      <div class="stats-row">
+        <div>
+          <span class="stat-num" id="gamesPlayed">0</span>
+          <span class="stat-label">Played</span>
+        </div>
+        <div>
+          <span class="stat-num" id="wins">0</span>
+          <span class="stat-label">Wins</span>
+        </div>
+        <div>
+          <span class="stat-num" id="winPercent">0%</span>
+          <span class="stat-label">Win %</span>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
