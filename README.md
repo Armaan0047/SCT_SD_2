@@ -1,43 +1,107 @@
 # Number Guessing Game
 
-A simple browser game where you try to guess a secret number. Built with plain HTML, CSS, and JavaScript as Task 2 of the SkillCraft Technology Software Development Internship.
+A responsive Number Guessing Game built using HTML, CSS, and JavaScript as part of the SkillCraft Technology Software Development Internship (Task 2).
 
 ## Live Demo
 
-Add your GitHub Pages link here after deploying, for example:
-`https://your-username.github.io/SCT_SD_2/`
+🌐 https://armaan0047.github.io/SCT_SD_2/
+
+---
 
 ## Features
 
-- Three difficulty levels: Easy (1–50), Medium (1–100), Hard (1–500)
-- Too High / Too Low / Correct feedback after every guess
-- Input validation (empty, text, decimals, out-of-range)
+- Three difficulty levels:
+  - Easy (1–50)
+  - Medium (1–100)
+  - Hard (1–500)
+- Random number generation for each game
+- Too High / Too Low feedback system
+- Input validation
+  - Empty input detection
+  - Non-numeric input handling
+  - Decimal number validation
+  - Range validation
 - Attempt counter
-- Best score saved for each difficulty
-- Game statistics: games played, wins, and win percentage
-- Data saved with localStorage, so it stays after you close the tab
-- Restart button
-- Dark mode toggle
-- Responsive layout that works on phones and desktops
+- Best score tracking for each difficulty
+- Game statistics
+  - Games Played
+  - Total Wins
+  - Win Percentage
+- LocalStorage support for saving scores and statistics
+- Restart game functionality
+- Dark/Light mode toggle
+- Responsive design for desktop and mobile devices
+
+---
+
+## Screenshot
+
+> Add a screenshot named `screenshot.png` in the repository root and uncomment the line below.
+
+![Number Guessing Game](screenshot.png)
+
+---
 
 ## How to Play
 
-1. Pick a difficulty level.
-2. Type a number in the box and click **Guess** (or press Enter).
-3. Use the Too High / Too Low hints to get closer.
-4. Try to win in as few attempts as possible to beat your best score.
-5. Use **Restart** to play again or switch difficulty anytime.
+1. Select a difficulty level.
+2. Enter your guess.
+3. Click **Guess** or press **Enter**.
+4. Use the hints:
+   - Too High
+   - Too Low
+5. Keep guessing until you find the correct number.
+6. Try to beat your best score.
 
-## Run Locally
+---
 
-Just open `index.html` in any web browser. No installation needed.
+## Project Structure
 
-## Built With
+```text
+SCT_SD_2/
+├── index.html
+├── css/
+│   └── style.css
+├── js/
+│   └── script.js
+├── README.md
+├── LICENSE
+└── .gitignore
+```
 
-- HTML
-- CSS
-- JavaScript
+## Technologies Used
+
+- HTML5
+- CSS3
+- JavaScript (Vanilla JS)
+- Local Storage API
+
+---
+
+## Installation
+
+No installation required.
+
+Simply download the project and open:
+
+```text
+index.html
+```
+
+in any modern web browser.
+
+---
+
+## Internship Information
+
+**Organization:** SkillCraft Technology
+
+**Track:** Software Development Internship
+
+**Task:** SCT_SD_2 – Number Guessing Game
+
+---
 
 ## License
 
-This project is licensed under the MIT License - see the [LICENSE](LICENSE) file.
+This project is licensed under the MIT License. See the LICENSE file for details.
