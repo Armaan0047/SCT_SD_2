@@ -36,9 +36,9 @@ A responsive Number Guessing Game built using HTML, CSS, and JavaScript as part 
 
 ## Screenshot
 
-> Add a screenshot named `screenshot.png` in the repository root and uncomment the line below.
 
-![Number Guessing Game](screenshot.png)
+
+![Number Guessing Game](image.png)
 
 ---
 
